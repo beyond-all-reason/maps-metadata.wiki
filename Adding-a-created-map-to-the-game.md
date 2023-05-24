@@ -91,7 +91,7 @@ Manually upload the map file via FTP to the [BAR live services](https://bar-rts.
 
 ### 🧑 Add map to the website
 
-Follow [these IceXuick’s instructions](https://discord.com/channels/549281623154229250/554307356360441876/1090972965765652560) to add the map to the website.
+Fill in [this form](https://airtable.com/shrolYiP2VQmdScmB) to propose map addition to the website.
 
 > Permission have: IceXuick <br>
 > Issue to automate: https://github.com/beyond-all-reason/maps-metadata/issues/32
