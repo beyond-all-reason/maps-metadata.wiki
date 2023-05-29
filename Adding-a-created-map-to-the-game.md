@@ -82,12 +82,9 @@ It’s required for people to be able to play the map in multiplayer. Currently,
 
 > Issue to reduce the 4 hours waiting time: https://github.com/beyond-all-reason/maps-metadata/issues/26
 
-### 🧑 Upload map to BAR live services server
+### 🤖 Upload map to BAR live services server
 
-Manually upload the map file via FTP to the [BAR live services](https://bar-rts.com/) server to `/www/maps/unprocessed` so replays and active games view include the map information.
-
-> Permissions have: Jazcash, IceXuick <br>
-> Issue to automate: https://github.com/beyond-all-reason/maps-metadata/issues/26
+BAR live services is automatically pulling every 5 minutes new maps using the https://maps-metadata.beyondallreason.dev/latest/live_maps.validated.json endpoint.
 
 ### 🧑 Add map to the website
 
