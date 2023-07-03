@@ -61,13 +61,9 @@ Changes will be automatically applied to the [BYAR-Chobby repository](https://gi
 - Update the minimap override image based on photo uploaded to Rowy and resize it appropriately
 - Update the minimap thumbnail image
 
-### 🧑 Update startboxes
+### 🤖 Update startboxes
 
-Updating startboxes for maps is not automated yet thus you need to update them manually if the default split is not correct. Update the following:
-- [`LuaMenu/configs/gameConfig/byar/savedBoxes.dat`](https://github.com/beyond-all-reason/BYAR-Chobby/blob/master/LuaMenu/configs/gameConfig/byar/savedBoxes.dat) in BYAR-Choby repo
-- [`etc/mapBoxes.conf`](https://github.com/beyond-all-reason/spads_config_bar/blob/main/etc/mapBoxes.conf) in SPADS configuration
-
-> Issue to automate: https://github.com/beyond-all-reason/maps-metadata/issues/27
+Startboxes editor is available in Rowy and changes are automatically pushed to SPADS config and BYAR Chobby.
 
 ### 🧑 Upload map to Google Drive folder
 
