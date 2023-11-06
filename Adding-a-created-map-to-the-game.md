@@ -74,9 +74,7 @@ Upload the map file to the [BYAR-Maps Google Drive folder](https://drive.google.
 
 ### 🤖 Upload map to autohost servers
 
-It’s required for people to be able to play the map in multiplayer. Currently, maps are pulled from the Google Drive folder every 4 hours.
-
-> Issue to reduce the 4 hours waiting time: https://github.com/beyond-all-reason/maps-metadata/issues/26
+It’s required for people to be able to play the map in multiplayer. Maps are automatically downloaded from CDN after pushing to this repo. They are available on servers within few minutes after submission.
 
 ### 🤖 Upload map to BAR live services server
 
