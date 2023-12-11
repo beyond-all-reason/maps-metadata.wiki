@@ -22,7 +22,7 @@ In the Maps table, click “Add row” to create a new map. If you want to updat
 - Upload the map screenshot from the previous step to the “Photo” column.
 - Populate the other fields with the relevant details.
 
-See the [Rowy fields] documentation page for the description of all of the fields.
+See the [Rowy Maps fields legend](Rowy Maps fields legend) documentation page for the description of all of the fields.
 
 ### 3. Propagate changes to the maps-metadata repository
 
