@@ -97,6 +97,15 @@ One way to actually get the shot:
 
 Min width/height: 1024px.
 
+### Sync To Repo
+
+Button to click to create a PR in this maps-metadata repo with changes for this single map.
+
+### Background image
+
+Should be a nice overall view of the map - preferably with DOF widget enabled, so it works well as an background image
+Min width 1920px
+
 ### Perspective photo
 
 Shot with normal FOV (30-40). It should be a transparent PNG - Use a tool like Photoshop, or Remove.bg (turn of map edge extension for best results). **Not a too low angle**, you should get a nice overview of the map.
