@@ -97,6 +97,10 @@ One way to actually get the shot:
 
 Min width/height: 1024px.
 
+### TMD
+
+You can upload your World Machine TMD file there instead of including it into the map file to reduce map file size.
+
 ### Sync To Repo
 
 Button to click to create a PR in this maps-metadata repo with changes for this single map.
