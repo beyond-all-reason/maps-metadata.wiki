@@ -9,11 +9,11 @@ You can upload the map file to https://springfiles.springrts.com/. It makes it a
 
 Alternatively, you can upload the file directly to BAR CDN, skipping SpringFiles. To do so, upload the map file to the Google Cloud Storage Bucket [`bar-springfiles-syncer_assets-upload`](https://console.cloud.google.com/storage/browser/bar-springfiles-syncer_assets-upload) from where it will be transferred directly to our CDN. All members of the BAR’s Google Group (that included contributors) have permission to do this.
 
-### 2. Add map to Rowy
+### 2. Add/Update map in Rowy
 
 Sign in to our Rowy instance: https://rowy.beyondallreason.dev/. By default you will only have a viewer role. You need to ask Marek, Nikuksis, Beherith or IceXuick to get an editor role.
 
-In the Maps table, click “Add row” to create a new map. If you want to update an existing map, locate it on the list and modify its details.
+In the Maps table: If you are adding an entirely new map, click “Add row”. If you are updating the map, locate it on the list and modify its details.
 
 - Start with the “spring name” column. When you fill it in, the “Parse” column will show text “Parsing…”. Once parsing is successful it will change to “Done” and automatically fill in a few of the fields.
 
