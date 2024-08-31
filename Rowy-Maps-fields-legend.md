@@ -121,3 +121,75 @@ Min width: 1440px.
 Should be cool/interesting/unique details of the map. Don't overload it with too many similar shots. Some units in shots are okay, as this can help convey scale.
 
 Min width: 1920px.
+
+### Map Lists
+
+A multi selection to pick to what map lists the map will belong to. The map lists are used e.g. as selection for rotation lobbies via e.g `!rotationtype map;popular16p`.
+
+### StartPos
+
+Configuration for start positions, at the moment used exclusively for the start positions suggestions widget (ffa startpos e.g. are still in game repo). The entry into this field is in JSON format, it doesn't have in-Rowy build UI like startboxes do.
+
+#### Configuration
+
+Example configuration looks like:
+
+```json
+{
+  "positions": {
+    "A": { "x": 100, "y": 100 },
+    "B": { "x": 200, "y": 441 },
+    "C": { "x": 234, "y": 923 },
+    "D": { "x": 853, "y": 748 },
+    "E": { "x": 843, "y": 757 }
+  },
+  "team": [
+    {
+      "playersPerTeam": 2,
+      "teamCount": 2,
+      "sides": [
+        {
+          "starts": [
+            { "spawnPoint": "A", "role": "air" },
+            { "spawnPoint": "B", "role": "front", "baseCenter": "E" }
+          ]
+        },
+        {
+          "starts": [
+            { "spawnPoint": "C", "role": "air/front" },
+            { "spawnPoint": "D", "role": "front" }
+          ]
+        }
+      ]
+    }
+  ]
+}
+```
+
+- `positions` is mapping from positions names to their locations on the map (the name can contain digits, letters, space, or one of `_.-`)
+
+  To help fill this in, there is a small helper tool: https://files.p2004a.com/startpos-editor/. It allows to graphically place points on the map texture and export JSON. It can also import JSON so can be used for modifications.
+
+- `team` is a list of configurations, each configuration is for some number of teams and players.
+  - There must be `teamCount` enries in `sides` array, each with `playersPerTeam` places.
+  - Each point references the position from the `positions` mapping, can have optional `baseCenter` to which the arrow is drawn to indicate that player should actually build base there.
+  - Each point can have also role defined, you can find the current valid list of roles defined in https://github.com/beyond-all-reason/maps-metadata/blob/main/map_list.schema.yaml (e.g. search for `air/front`)
+
+Once everything is filled in, and you clicked "Sync To Repo" (see above), make sure that the tests on the open pull requests are passing as there is additional validation of configuration.
+
+#### Testing
+
+Once you have the JSON config, you can test it inside the game, in skirmish:
+
+1. Use https://files.p2004a.com/encode_startpos.html to encode it into modoption value
+2. Make sure that Settings->Developer->Show Hidden Modoptions is checked
+3. Open skirmish, select map
+4. Set modoption value in Adv Options->MapMetadata->Map Metadata startpos
+5. Fill in the game with bots until you have the configuration you want to test
+
+#### References
+[Feature design](https://docs.google.com/document/d/1YD8Wo31-i5G0fdWjOYhzac9gOpXf8v_cHZ6Nr8DQMVQ/edit), [Discord thread](https://discord.com/channels/549281623154229250/1259438392316526602)
+
+### StartPos Active
+
+Whatever the start positions configuration from previous step is actually active, allows to quickly disable broken configs without completely removing data.
