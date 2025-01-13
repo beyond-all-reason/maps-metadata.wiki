@@ -38,4 +38,4 @@ You can update the open pull request with new changes by clicking the “Open PR
 
 ### 4. Automation takes over
 
-After your pull request gets merged, there is nothing more to do, the automation takes over and pushes the map automatically to all the places it's supposed to be in. You game will be available in game within a few minutes.
+After your pull request gets merged, there is nothing more to do, the automation takes over and pushes the map automatically to all the places it's supposed to be in. Your map will be available in game within a few minutes.
