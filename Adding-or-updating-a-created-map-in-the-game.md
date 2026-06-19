@@ -3,6 +3,9 @@ This documentation provides a guide to adding or updating an existing map (for w
 
 # Steps
 
+> [!IMPORTANT]  
+> This instructions assume you map was already reviewed and approved according to the process outlined on Discord. Those steps are for the final upload so the map is available in the game.
+
 ### 1. Upload the map file
 
 You can upload the map file to https://springfiles.springrts.com/. It makes it available across all Recoil/Spring Engine games. 
