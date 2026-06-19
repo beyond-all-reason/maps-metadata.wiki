@@ -4,7 +4,7 @@ This documentation provides a guide to adding or updating an existing map (for w
 # Steps
 
 > [!IMPORTANT]  
-> This instructions assume you map was already reviewed and approved according to the process outlined on Discord. Those steps are for the final upload so the map is available in the game.
+> This instructions assume that your map was already reviewed and approved according to the process outlined on Discord [`#mapping`](https://discord.com/channels/549281623154229250/554307356360441876) channel. Those steps are for the final upload so the map is available in the game.
 
 ### 1. Upload the map file
 
