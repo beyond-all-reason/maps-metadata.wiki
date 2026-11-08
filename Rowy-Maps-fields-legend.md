@@ -64,6 +64,8 @@ Automaticaly filled in column based on number of configured startboxes.
 
 Graphical editor for the given startbox configuration. **Remember to click save button** when leaving the editor to save changes so they are not discarded.
 
+There is also a separate companion tool https://bar-custom-startboxes.pages.dev/ that can be used by players to pre-create configurations and share easily with devs.
+
 #### Max Players Per Starbox
 
 How many player fit in every individual startbox. This value times number of startboxes is then compared to the top "Player Count" to verify that fields are set correctly.
