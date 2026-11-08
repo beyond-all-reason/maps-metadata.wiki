@@ -128,9 +128,9 @@ A multi selection to pick to what map lists the map will belong to. The map list
 
 ### StartPos
 
-Configuration for start positions, at the moment used exclusively for the start positions suggestions widget (ffa startpos e.g. are still in game repo). The entry into this field is in JSON format, it doesn't have in-Rowy build UI like startboxes do.
+Configuration for start positions, at the moment used exclusively for the start positions suggestions widget (ffa startpos e.g. are still in game repo). There is a graphical editor for those just like for the given startboxes configuration. **Remember to click save button** when leaving the editor to save changes so they are not discarded.
 
-#### Configuration
+#### Details of configuration
 
 Example configuration looks like:
 
@@ -167,9 +167,6 @@ Example configuration looks like:
 ```
 
 - `positions` is mapping from positions names to their locations on the map (the name can contain digits, letters, space, or one of `_.-`)
-
-  To help fill this in, there is a small helper tool: https://files.p2004a.com/startpos-editor/. It allows to graphically place points on the map texture and export JSON. It can also import JSON so can be used for modifications.
-
 - `team` is a list of configurations, each configuration is for some number of teams and players.
   - There must be `teamCount` enries in `sides` array, each with `playersPerTeam` places.
   - Each point references the position from the `positions` mapping, can have optional `baseCenter` to which the arrow is drawn to indicate that player should actually build base there.
@@ -181,11 +178,12 @@ Once everything is filled in, and you clicked "Sync To Repo" (see above), make s
 
 Once you have the JSON config, you can test it inside the game, in skirmish:
 
-1. Use https://files.p2004a.com/encode_startpos.html to encode it into modoption value
-2. Make sure that Settings->Developer->Show Hidden Modoptions is checked
-3. Open skirmish, select map
-4. Set modoption value in Adv Options->MapMetadata->Map Metadata startpos
-5. Fill in the game with bots until you have the configuration you want to test
+1. Copy the json copy from Rowy
+2. Use https://files.p2004a.com/encode_startpos.html to encode it into modoption value
+3. Make sure that Settings->Developer->Show Hidden Modoptions is checked
+4. Open skirmish, select map
+5. Set modoption value in Adv Options->MapMetadata->Map Metadata startpos
+6. Fill in the game with bots until you have the configuration you want to test
 
 #### References
 [Feature design](https://docs.google.com/document/d/1YD8Wo31-i5G0fdWjOYhzac9gOpXf8v_cHZ6Nr8DQMVQ/edit), [Discord thread](https://discord.com/channels/549281623154229250/1259438392316526602)
