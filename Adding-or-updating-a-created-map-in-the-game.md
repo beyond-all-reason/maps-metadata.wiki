@@ -3,14 +3,15 @@ This documentation provides a guide to adding or updating an existing map (for w
 
 # Steps
 
-> [!IMPORTANT]  
+> [!IMPORTANT]
 > This instructions assume that your map was already reviewed and approved according to the process outlined on Discord [`#mapping`](https://discord.com/channels/549281623154229250/554307356360441876) channel. Those steps are for the final upload so the map is available in the game.
 
 ### 1. Upload the map file
 
-You can upload the map file to https://springfiles.springrts.com/. It makes it available across all Recoil/Spring Engine games. 
+> [!IMPORTANT]
+> Before you upload map to BAR infra please unpack it yourself and verify that it doesn't try to bundle any game changing behavior via custom widgets and gadgets.
 
-Alternatively, you can upload the file directly to BAR CDN, skipping SpringFiles. To do so, upload the map file to the Google Cloud Storage Bucket [`bar-springfiles-syncer_assets-upload`](https://console.cloud.google.com/storage/browser/bar-springfiles-syncer_assets-upload) from where it will be transferred directly to our CDN. All members of the BAR’s Google Group (that included contributors) have permission to do this.
+Upload the map file to the Google Cloud Storage Bucket [`bar-springfiles-syncer_assets-upload`](https://console.cloud.google.com/storage/browser/bar-springfiles-syncer_assets-upload) from where it will be transferred directly to our CDN. All members of the BAR’s Google Group (that included contributors) have permission to do this.
 
 ### 2. Add/Update map in Rowy
 
